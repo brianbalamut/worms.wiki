@@ -1,2 +1,1 @@
----
-This is the end.
+Start: Custom Footer :End
